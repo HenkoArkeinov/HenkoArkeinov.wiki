@@ -123,7 +123,7 @@ A GET request will return all available news articles.
 
 A POST request will save a new news article into the database.
 
-By connecting a database (e.g., MySQL or PostgreSQL), the portal can permanently store and retrieve news.
+By connecting a database (e.g., MySQL or PostgreSQL), the portal can permanently store and retrieve news for [Joy Casino](https://joy.ledup.ru/).
 
 **Conclusion**
 
